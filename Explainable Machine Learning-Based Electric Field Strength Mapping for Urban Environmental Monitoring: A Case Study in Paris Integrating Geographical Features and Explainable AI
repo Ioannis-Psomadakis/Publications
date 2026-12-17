@@ -6,6 +6,6 @@ Authors:
 Yiannis Kiouvrekis *, Ioannis Psomadakis, Kostas Vavouranakis, Sotiris Zikas, Ilias Katis, Ioannis Tsilikas, Theodor Panagiotakopoulos, Ioannis Filippopoulos
 
 Description:
-This study explores the use of explainable machine learning models to map electric field strength in urban environments, aiming to improve environmental monitoring and urban planning practices.
-By integrating data from various sources, including geographical features and urban characteristics, the research provides actionable insights into the factors influencing electromagnetic exposure.
-The focus on explainability ensures transparency in the models' predictions, making them more accessible to urban planners and policymakers, and fostering data-driven decision-making for better public health and urban sustainability.
+This study identifies the best machine learning approach for building electric field strength maps across Paris, using a dataset that combines electromagnetic measurements with population density, urbanisation and building characteristics.
+A total of 410 k-nearest neighbours, neural network and decision tree models were evaluated, with k-nearest neighbours achieving the most accurate and stable performance.
+Explainable AI (SHAP) shows that the total building volume around each antenna and population density are the most influential factors, enabling detailed, interpretable maps for urban environmental monitoring.
