@@ -1,0 +1,11 @@
+Publication:
+Forecasting of PM2.5/PM10 Using Machine Learning: A Benchmarking Study Based on Open Air Quality IoT Datasets. Electronics, MDPI
+URL:
+https://www.mdpi.com/2079-9292/15/19/4496
+Authors:
+Ioannis Psomadakis, Christos Christakis, Christina L. Metallidou, Theodor Panagiotakopoulos, Angeliki I. Katsafadou, Yiannis Kiouvrekis *
+
+Description:
+This study benchmarks machine learning models for forecasting next-day and next-week maximum PM2.5 and PM10 concentrations, using real-world data from stations of the Greek National Air Pollution Monitoring Network with records of 4 to 24 years.
+Random Forest, Support Vector Regression, Neural Networks and LSTM are compared against naïve persistence and SARIMA baselines, using a two-stage evaluation design: model selection across 40 sliding chronological windows, followed by assessment on held-out data never used for selection.
+Support Vector Regression proved the most reliable model overall, while the results show that model rankings can depend strongly on the chosen evaluation window, highlighting the importance of multi-window validation and strong baselines in operational forecasting.
