@@ -1,0 +1,11 @@
+Publication:
+A Systematic Review of Artificial Intelligence and Machine Learning Techniques for Microplastic Detection and Analysis. Microplastics, MDPI
+URL:
+https://www.mdpi.com/2673-8929/5/3/165
+Authors:
+Yiannis Kiouvrekis *, Ioannis Psomadakis, Theodor Panagiotakopoulos
+
+Description:
+This systematic review, following PRISMA guidelines, analyses 113 studies on the use of artificial intelligence and machine learning for detecting and analysing microplastics.
+Contrary to the assumption that deep learning dominates, classical and chemometric methods such as support vector machines are at least as common, with method choice driven mainly by the type of input data: spectroscopic data versus images.
+The review shows that reported accuracies come from heterogeneous, non-comparable datasets, and calls for open benchmarks, standardised reporting and explainable methods.
